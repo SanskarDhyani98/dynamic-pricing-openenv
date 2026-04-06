@@ -1,0 +1,5 @@
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+requests>=2.25.0
+# urllib3 v2 warns on macOS CommandLineTools Python (LibreSSL); v1.x is fine for this client
+urllib3>=1.26.0,<2
